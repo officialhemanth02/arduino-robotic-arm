@@ -110,3 +110,7 @@ python tools/arm_serial_cli.py --port COM4
 ## License
 
 MIT License — see `LICENSE`.
+
+## 🎥 Project Demonstration
+
+[Watch my 5-DOF Arduino Robotic Arm in action](https://youtube.com/shorts/bMDvLXa83EM)
